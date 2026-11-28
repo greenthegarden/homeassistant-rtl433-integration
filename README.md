@@ -51,7 +51,7 @@ sudo apt install librtlsdr-dev libusb-dev
 # Build rtl_433
 cd rtl_433/
 cmake -B build
-sudo cmake --build build --target install
+sudo cmake --build build -j 1 --target install
 ```
 
 [rtl_433_building]: https://github.com/merbanan/rtl_433/blob/master/docs/BUILDING.md
