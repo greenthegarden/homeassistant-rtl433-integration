@@ -45,7 +45,10 @@ git clone https://github.com/merbanan/rtl_433.git
 Follow the instructions in the [rtl_433/docs/BUILDING.md][rtl_433_building] to build and install the rtl_433 binary, summarised as
 
 ```bash
+# Install dependencies
 sudo apt install build-essential cmake
+sudo apt install librtlsdr-dev libusb-dev
+# Build rtl_433
 cd rtl_433/
 cmake -B build
 sudo cmake --build build --target install
