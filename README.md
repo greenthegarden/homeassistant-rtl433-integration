@@ -50,8 +50,9 @@ sudo apt install build-essential cmake
 sudo apt install librtlsdr-dev libusb-dev
 # Build rtl_433
 cd rtl_433/
-cmake -B build
-sudo cmake --build build -j 1 --target install
+cmake -DFORCE_COLORED_BUILD:BOOL=ON -DCMAKE_BUILD_TYPE=Release -DENABLE_COMPILE_LOW_MEMORY=ON -B build
+cmake --build build
+sudo cmake--build build --target install
 ```
 
 [rtl_433_building]: https://github.com/merbanan/rtl_433/blob/master/docs/BUILDING.md
