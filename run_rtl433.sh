@@ -14,5 +14,4 @@ MQTT_BROKER=broker-host.local
 MQTT_USERNAME=mqttuser
 MQTT_PASSWORD="changeme"
 
-rtl_433 -C si -F "mqtt://${BROKER}:1883,user=${MQTT_USERNAME},pass=${MQTT_PASSWORD},events=rtl433[/id]" -F log
-
+rtl_433 -C si -F "mqtt://${MQTT_BROKER}:1883,user=${MQTT_USERNAME},pass=${MQTT_PASSWORD},events=rtl433[/id]" -F log
